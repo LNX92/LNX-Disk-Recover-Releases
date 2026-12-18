@@ -17,7 +17,11 @@ Her sürümün notlarında dosyaların SHA-256 değerleri yazar. Uygulama, indir
 - Dosya listesi kaybolmuş disklerde içeriğe göre derin tarama
 - Silinmiş veya tablodan düşmüş bölümleri bulma
 - Arızalı disklerden, kaldığı yerden sürebilen disk imajı
-- Ubuntu Server gibi ISO dosyalarını ve disk imajlarını USB belleğe veya diske yazma, sonra geri okuyup doğrulama
+- Ubuntu gibi ISO dosyalarını ve disk imajlarını USB belleğe veya diske yazma, sonra geri okuyup doğrulama
+- Ubuntu için kalıcı alan: değişiklikler ve dosyalar bellekte kalır
+- Windows 10 ve 11 kurulum belleği: GPT veya MBR, FAT32 veya NTFS; isteğe bağlı Windows 11 kurulum seçenekleri
+- USB bellek biçimlendirme ve bozuk yer ile sahte boyut testi
+- ISO özet denetimi (MD5, SHA-1, SHA-256, SHA-512) ve Ubuntu ISO indirme
 - Kurtarılan diske hiçbir şey yazılmaz
 
 ## Lisans
